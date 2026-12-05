@@ -345,7 +345,13 @@
   <!-- NOTAS_START -->
   <url>
     <loc>https://sayeghstudio.com/blog/notas/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sayeghstudio.com/blog/notas/proteger-vivienda-durante-obra-remodelacion-cdmx/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -609,7 +615,7 @@
   </url>
   <url>
     <loc>https://sayeghstudio.com/blog/notas/como-aumentar-plusvalia-residencial/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

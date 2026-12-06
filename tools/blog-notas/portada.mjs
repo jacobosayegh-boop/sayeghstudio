@@ -1,9 +1,10 @@
-// Pide la imagen base de una portada al flujo «[v2] Bitácora · Portada» del pod (fal.ai flux/dev,
-// respaldo Nano Banana Pro; tope 20 al mes). Costo aproximado: 0.03 USD por imagen.
+// Pide la imagen base de una portada al flujo «[v2] Bitácora · Portada» del pod (prompt de Opus 5.5 + fal.ai FLUX 3.1,
+// respaldo Nano Banana Pro; tope 20 al mes). Antes de guardarla le quita los metadatos (C2PA, Exif, XMP).
 // Uso: node tools/blog-notas/portada.mjs <slug> "<prompt en inglés: material o detalle, sin personas ni texto>" <salida.jpg>
 // Requiere N8N_API_KEY en el entorno (la clave del webhook se lee del pod; nunca se imprime ni se guarda).
 // Sale con código 2 si no hay imagen: entonces usa una foto real de assets/images/ o una portada vieja.
 import fs from "node:fs";
+import { stripImageMetadata } from "./limpiar_metadatos.mjs";
 
 const [slug, prompt, salida] = process.argv.slice(2);
 if (!slug || !prompt || !salida) { console.error("Uso: portada.mjs <slug> <prompt> <salida.jpg>"); process.exit(1); }
@@ -31,5 +32,9 @@ if (!j.ok) { console.error(`Sin portada (${r.status}): ${j.error || "respuesta v
 let bytes;
 if (j.url) bytes = Buffer.from(await (await fetch(j.url)).arrayBuffer());
 else bytes = Buffer.from(j.b64, "base64");
+const limpia = stripImageMetadata(bytes);
+if (limpia.ok) bytes = limpia.buffer;
+else console.warn(`Aviso: no se pudieron quitar los metadatos (${limpia.error}); se guarda la imagen tal cual.`);
 fs.writeFileSync(salida, bytes);
-console.log(`Portada lista (${j.fuente}, ${Math.round(bytes.length / 1024)} KB): ${salida}`);
+const quitados = limpia.ok && limpia.eliminados.length ? `, sin ${limpia.eliminados.join(", ")}` : "";
+console.log(`Portada lista (${j.fuente}, ${Math.round(bytes.length / 1024)} KB${quitados}): ${salida}`);

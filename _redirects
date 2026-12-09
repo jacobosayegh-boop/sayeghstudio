@@ -70,6 +70,9 @@
 # Nichos: casa, inversion, broker, comercial, todos. Reversa: borrar estas dos líneas.
 /pinterest/obra/:nicho    https://masterful-nightingale.pikapod.net/webhook/pin-v2-feed-0001/pin-v2-7c3e9a41b2d8/feed/:nicho   200!
 /pinterest/img/:archivo   https://masterful-nightingale.pikapod.net/webhook/pin-v2-img-0001/pin-v2-7c3e9a41b2d8/img/:archivo   200!
+# Feed de Pinterest del Calendario (Jacobo 09-12): solo pines aprobados y ya publicados, un token opaco por tablero.
+# Reversa: borrar esta línea.
+/pinterest/cal/:token     https://buffer.sayeghstudio.com/feed/pinterest/:token   200!
 
 # Bitácora de obra propia (antes Soro).
 # NOTAS_START

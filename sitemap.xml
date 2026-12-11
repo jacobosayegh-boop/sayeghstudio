@@ -345,7 +345,13 @@
   <!-- NOTAS_START -->
   <url>
     <loc>https://sayeghstudio.com/blog/notas/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sayeghstudio.com/blog/notas/como-leer-dictamen-estructural-casa-cdmx/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -609,7 +615,7 @@
   </url>
   <url>
     <loc>https://sayeghstudio.com/blog/notas/contrato-precio-alzado-obra/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

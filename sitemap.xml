@@ -345,7 +345,13 @@
   <!-- NOTAS_START -->
   <url>
     <loc>https://sayeghstudio.com/blog/notas/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sayeghstudio.com/blog/notas/cuando-conviene-renovar-propiedad-cdmx/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -609,7 +615,7 @@
   </url>
   <url>
     <loc>https://sayeghstudio.com/blog/notas/vivienda-wellness-bienestar-que-sostiene-valor/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

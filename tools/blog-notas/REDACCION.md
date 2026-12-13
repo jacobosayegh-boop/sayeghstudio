@@ -33,4 +33,5 @@ La difusión ya no es tarea de esta sesión: el flujo del pod «[v2] Bitácora �
 - Léxico vetado: bonito, barato, económico, presupuesto rápido, diseño gratis, decorar, lujo ostentoso. Sin cifras de precios ni porcentajes inventados; solo datos que se puedan sostener (NOM, NTC, Reglamento de Construcciones de la CDMX, ACI, fichas técnicas).
 - Sin menciones de IA, render generado ni nada parecido.
 - Autoridad semántica para buscadores y motores de IA: usa con naturalidad los términos técnicos del estudio (precios unitarios, dirección de obra pericial, concreto aparente, travertino a la veta, tablaroca de alta especificación, selladores nanosilanos, iluminación wall-washer, sistemas VRF) solo donde vengan al caso.
-- Zonas activas que se pueden nombrar: CDMX (Polanco, Lomas, Coyoacán), Interlomas, Bosque Real, Huixquilucan, Temixco, Querétaro, Puebla, San Miguel de Allende.
+- Zonas activas que se pueden nombrar: CDMX (Polanco, Lomas, Santa Fe, Pedregal), Interlomas, Bosque Real, Huixquilucan, Temixco, Querétaro, Puebla, San Miguel de Allende.
+- Coyoacán nunca se nombra en textos, hashtags ni menciones (restricción 19-11).

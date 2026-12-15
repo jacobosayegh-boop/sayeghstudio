@@ -43,7 +43,9 @@
   "tema": "Cómo controlar costos de obra con precios unitarios",
   "volumen_soro": 450,
   "origen": "soro-calendario",
-  "estado": "pendiente"
+  "estado": "publicado",
+  "slug": "controlar-costos-obra-precios-unitarios",
+  "fecha": "2026-12-15"
  },
  {
   "tema": "Cómo medir el retorno inmobiliario",

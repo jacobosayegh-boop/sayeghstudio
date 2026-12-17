@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "id": "propia-2026-12-17-como-medir-retorno-inversion-remodelacion-cdmx",
+   "title": "Cómo medir el retorno de una remodelación en CDMX",
+   "slug": "como-medir-retorno-inversion-remodelacion-cdmx",
+   "excerpt": "Plusvalía neta, tasa de capitalización, VPN y TIR: las cuatro cuentas para saber si una obra rinde más que el costo de oportunidad de tu capital.",
+   "date": "17 de diciembre de 2026",
+   "isoDate": "2026-12-17T12:25:05.141Z",
+   "image": "https://sayeghstudio.com/assets/images/blog-notas/como-medir-retorno-inversion-remodelacion-cdmx.webp",
+   "url": "https://sayeghstudio.com/blog/notas/como-medir-retorno-inversion-remodelacion-cdmx/",
+   "difusion": {
+    "facebook": "¿Tu remodelación rinde más que dejar el dinero quieto? Se mide con cuatro cuentas: plusvalía neta, tasa de capitalización, valor presente neto y tasa interna de retorno. En la nota explicamos qué entra en cada una, por qué el calendario de pagos de la obra cambia el resultado, cómo correr tres escenarios antes de firmar y qué intervenciones suelen reconocer los avalúos. Úsala si piensas remodelar una casa en CDMX para vender o para rentar. Léela aquí: https://sayeghstudio.com/blog/notas/como-medir-retorno-inversion-remodelacion-cdmx/",
+    "gbp": "¿Cómo saber si una remodelación deja más que el costo de oportunidad de tu capital? En nuestra nota explicamos cómo calcular la plusvalía neta, la tasa de capitalización, el valor presente neto y la tasa interna de retorno de una casa en Lomas, Polanco, Interlomas o Bosque Real, y por qué conviene correr tres escenarios antes de comprometer la obra. Incluye qué revisar en el avalúo y en el calendario de estimaciones. Lee la nota o inicia tu Auditoría de Viabilidad con Sayegh Studio.",
+    "og": "https://sayeghstudio.com/assets/images/blog-notas/redes/como-medir-retorno-inversion-remodelacion-cdmx-og.jpg",
+    "historia": "https://sayeghstudio.com/assets/images/blog-notas/redes/como-medir-retorno-inversion-remodelacion-cdmx-historia.jpg",
+    "gbp_imagen": "https://sayeghstudio.com/assets/images/blog-notas/redes/como-medir-retorno-inversion-remodelacion-cdmx-gbp.jpg"
+   }
+  },
+  {
    "id": "propia-2026-12-15-controlar-costos-obra-precios-unitarios",
    "title": "Controlar costos durante la obra con precios unitarios",
    "slug": "controlar-costos-obra-precios-unitarios",

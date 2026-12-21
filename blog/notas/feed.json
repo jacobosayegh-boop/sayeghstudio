@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "id": "propia-2026-12-21-arquitectura-silenciosa-materiales-luz-acustica-casa",
+   "title": "Arquitectura silenciosa: materiales, luz y acústica de una casa",
+   "slug": "arquitectura-silenciosa-materiales-luz-acustica-casa",
+   "excerpt": "Travertino mate, concreto aparente según ACI 303R y límites de ruido de la NOM-081 definen una casa silenciosa en CDMX.",
+   "date": "21 de diciembre de 2026",
+   "isoDate": "2026-12-21T12:25:14.366Z",
+   "image": "https://sayeghstudio.com/assets/images/blog-notas/arquitectura-silenciosa-materiales-luz-acustica-casa.webp",
+   "url": "https://sayeghstudio.com/blog/notas/arquitectura-silenciosa-materiales-luz-acustica-casa/",
+   "difusion": {
+    "facebook": "¿Por qué algunas casas se sienten tranquilas apenas cruzas la puerta? La respuesta está en decisiones constructivas: travertino con acabado mate, concreto aparente planeado desde la cimbra, muros con aislamiento acústico ensayado y luz rasante a 2700 K. En la nota explicamos qué pedir por escrito antes de contratar, desde el nivel de acabado de la tablaroca hasta los límites de ruido de la NOM-081 para el equipo de climatización. Sirve a quien proyecta una casa nueva o una remodelación en CDMX, Interlomas o San Miguel de Allende. Léela aquí: https://sayeghstudio.com/blog/notas/arquitectura-silenciosa-materiales-luz-acustica-casa/",
+    "gbp": "¿Cómo se construye una casa silenciosa? En nuestra nota repasamos los materiales y los detalles técnicos que lo logran: travertino mate cortado a la veta, concreto aparente con cimbra planeada, muros de tablaroca con aislamiento acústico, sistemas VRF silenciosos por zona e iluminación cálida con efecto wall-washer. Incluye una lista de cinco documentos que conviene tener firmados antes de iniciar la obra. Es útil para propietarios de residencias en Lomas, Polanco, Interlomas o Bosque Real. Lee la nota o inicia tu Auditoría de Viabilidad con Sayegh Studio.",
+    "og": "https://sayeghstudio.com/assets/images/blog-notas/redes/arquitectura-silenciosa-materiales-luz-acustica-casa-og.jpg",
+    "historia": "https://sayeghstudio.com/assets/images/blog-notas/redes/arquitectura-silenciosa-materiales-luz-acustica-casa-historia.jpg",
+    "gbp_imagen": "https://sayeghstudio.com/assets/images/blog-notas/redes/arquitectura-silenciosa-materiales-luz-acustica-casa-gbp.jpg"
+   }
+  },
+  {
    "id": "propia-2026-12-19-reventa-patrimonial-expediente-tecnico-cdmx",
    "title": "Reventa patrimonial: el expediente técnico que pide el comprador",
    "slug": "reventa-patrimonial-expediente-tecnico-cdmx",

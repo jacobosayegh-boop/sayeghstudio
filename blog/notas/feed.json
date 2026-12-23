@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "id": "propia-2026-12-23-conservacion-patrimonial-residencial-guia-tecnica",
+   "title": "Conservación patrimonial residencial: guía técnica para obra",
+   "slug": "conservacion-patrimonial-residencial-guia-tecnica",
+   "excerpt": "Catálogo, calas, humedad, morteros de cal y refuerzo sísmico: el orden técnico para conservar una casa patrimonial en CDMX sin dañar lo original.",
+   "date": "23 de diciembre de 2026",
+   "isoDate": "2026-12-23T12:25:40.700Z",
+   "image": "https://sayeghstudio.com/assets/images/blog-notas/conservacion-patrimonial-residencial-guia-tecnica.webp",
+   "url": "https://sayeghstudio.com/blog/notas/conservacion-patrimonial-residencial-guia-tecnica/",
+   "difusion": {
+    "facebook": "¿Sabes qué tipo de protección tiene tu casa antigua? Puede ser monumento histórico (INAH), arquitectura del siglo XX con valor artístico (INBAL) o inmueble catalogado en una área de conservación patrimonial de la SEDUVI. De eso depende qué permisos necesitas antes de mover un muro. En la nota explicamos el orden técnico de una intervención: catálogo, dictamen con calas, humedad y salitre, morteros de cal compatibles con la mampostería antigua y refuerzo sísmico que respeta el original. Sirve a quien tiene o piensa comprar una casa patrimonial en CDMX, Querétaro, Puebla o San Miguel de Allende. Léela aquí: https://sayeghstudio.com/blog/notas/conservacion-patrimonial-residencial-guia-tecnica/",
+    "gbp": "¿Cómo se conserva una casa antigua sin dañarla? Nuestra nota repasa el orden técnico: confirmar si el inmueble está catalogado, levantar su estado actual, hacer un dictamen estructural con calas, corregir la humedad y el salitre antes de cualquier acabado, y elegir morteros de cal y cantera compatibles con la mampostería original. Incluye la lista de documentos que conviene tener al terminar la obra. Es útil para propietarios de casas patrimoniales en Lomas, Polanco, Interlomas, Querétaro, Puebla o San Miguel de Allende. Lee la nota o inicia tu Auditoría de Viabilidad con Sayegh Studio.",
+    "og": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-tecnica-og.jpg",
+    "historia": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-tecnica-historia.jpg",
+    "gbp_imagen": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-tecnica-gbp.jpg"
+   }
+  },
+  {
    "id": "propia-2026-12-21-arquitectura-silenciosa-materiales-luz-acustica-casa",
    "title": "Arquitectura silenciosa: materiales, luz y acústica de una casa",
    "slug": "arquitectura-silenciosa-materiales-luz-acustica-casa",

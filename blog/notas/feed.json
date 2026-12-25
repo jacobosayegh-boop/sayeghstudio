@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "id": "propia-2026-12-25-conservacion-patrimonial-residencial-guia-casa-cdmx",
+   "title": "Conservación patrimonial residencial: guía para una casa antigua",
+   "slug": "conservacion-patrimonial-residencial-guia-casa-cdmx",
+   "excerpt": "Qué consultar al INAH, INBAL y SEDUVI, cómo diagnosticar muros de cal y por qué el cemento causa salitre en una casa antigua de CDMX.",
+   "date": "25 de diciembre de 2026",
+   "isoDate": "2026-12-25T12:25:17.121Z",
+   "image": "https://sayeghstudio.com/assets/images/blog-notas/conservacion-patrimonial-residencial-guia-casa-cdmx.webp",
+   "url": "https://sayeghstudio.com/blog/notas/conservacion-patrimonial-residencial-guia-casa-cdmx/",
+   "difusion": {
+    "facebook": "¿Sabías que una casa construida entre los siglos XVI y XIX ya es monumento histórico por ley, aunque nadie la haya declarado? Esa es la primera consulta antes de tocar una casa antigua. En la nota explicamos cómo distinguir lo que atiende el INAH de lo que atiende el INBAL, qué piden las Áreas de Conservación Patrimonial de SEDUVI y por qué un aplanado de cemento sobre muros de cal produce salitre. Incluye una lista de seis pasos para el primer mes de proyecto. Léela aquí: https://sayeghstudio.com/blog/notas/conservacion-patrimonial-residencial-guia-casa-cdmx/",
+    "gbp": "¿Tu casa tiene más de cien años o está en una zona de conservación patrimonial? Antes de intervenirla conviene saber si el INAH, el INBAL o SEDUVI intervienen en el permiso, hacer calas y levantamiento métrico, y elegir morteros de cal compatibles con los muros originales. En la nota repasamos el diagnóstico estructural, los criterios de intervención mínima y cómo contratar una obra patrimonial con precios unitarios firmados antes de la primera excavación. Es útil para propietarios en CDMX, Lomas de Chapultepec, Interlomas, Bosque Real o San Miguel de Allende. Lee la nota o inicia tu Auditoría de Viabilidad con Sayegh Studio.",
+    "og": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-casa-cdmx-og.jpg",
+    "historia": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-casa-cdmx-historia.jpg",
+    "gbp_imagen": "https://sayeghstudio.com/assets/images/blog-notas/redes/conservacion-patrimonial-residencial-guia-casa-cdmx-gbp.jpg"
+   }
+  },
+  {
    "id": "propia-2026-12-21-arquitectura-silenciosa-materiales-luz-acustica-casa",
    "title": "Arquitectura silenciosa: materiales, luz y acústica de una casa",
    "slug": "arquitectura-silenciosa-materiales-luz-acustica-casa",
